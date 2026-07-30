@@ -1,0 +1,8 @@
+opencv-python
+SpeechRecognition
+google-genai
+requests
+numpy
+flask
+gTTS
+pydub
